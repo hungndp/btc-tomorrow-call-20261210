@@ -10,10 +10,11 @@ Entry for the make.fun competition
 
 ## The call
 
-> Bitcoin closes Friday, Dec 11 at $50,779 as a soft November CPI at 8:30 ET today cools the Fed's hawkish hike path and carries the bounce to the 78.6% retrace.
+> Bitcoin closes Friday, Dec 11 at $50,779 as November CPI at 8:30 ET lifts it off the 61.8% shelf $49,125 to the 78.6% retrace of the $52,885-$43,042 selloff.
 
-159 characters, one sentence, one claim: an exact BTC/USD close for
-Friday, Dec 11, 2026 and the single macro catalyst behind it.
+157 characters, one sentence, one claim: an exact BTC/USD close for
+Friday, Dec 11, 2026, two stacked technical anchors, and the single macro
+catalyst behind it.
 
 ## How the number is built
 
@@ -35,7 +36,9 @@ Dec 3–5 selloff leg (daily closes, CoinGecko):
 Live check at build (CoinGecko, Thu 2026-12-10 ~02:20 UTC): BTC $49,129 —
 $4 above the 61.8% level — on $43B 24h volume, after printing a $50,990
 intraday high. The bounce has already reclaimed the 61.8% level; the 78.6%
-level is the next rung, just under today's high.
+level is the next rung, just under today's high. Re-check at v2 (CoinGecko,
+Thu 2026-12-10 ~02:45 UTC): BTC $48,972, 24h high still $50,990 — price
+testing the 61.8% shelf from just below it.
 
 **Anchor 2 — macro catalyst.** US November CPI prints Thu Dec 10, 8:30 ET.
 Consensus: headline −0.1% m/m (prior +0.4%), core +0.2% m/m (Bloomberg
