@@ -10,63 +10,33 @@ Entry for the make.fun competition
 
 ## The call
 
-> Bitcoin closes Friday, Dec 11 at $50,779 as November CPI at 8:30 ET lifts it off the 61.8% shelf $49,125 to the 78.6% retrace of the $52,885-$43,042 selloff.
+> Bitcoin closes Monday, Dec 14 at $48,194 as $339.9M of Dec 10 ETF inflows lift it to the 38.2% retrace of the $51,100-$46,397 flush.
 
-157 characters, one sentence, one claim: an exact BTC/USD close for
-Friday, Dec 11, 2026, two stacked technical anchors, and the single macro
-catalyst behind it.
+132 characters, one sentence, one claim: an exact BTC/USD close for
+Monday, Dec 14, 2026 (tomorrow relative to the Dec 13 close), the
+dated ETF flow behind it, and the retrace level it prices.
 
 ## How the number is built
 
-The price is the output of shown arithmetic with two stacked anchors —
-never a single named level.
+Market context at build (Fri Dec 11, 2026): BTC ~$46,926 at
+04:13 UTC (Finnhub/Binance snapshot); Dec 9 high $51,100, Dec 11
+low $46,397. November CPI printed in line on Dec 10 and the
+post-Fed bounce flushed ~7%, yet spot BTC ETFs took in $339.91M
+on Dec 10 — a fourth straight inflow day. After a violent down
+move the next close usually retraces rather than extrapolating
+the slide, so the call prices the 38.2% retrace of the flush leg:
 
-**Anchor 1 — technical structure.** Fibonacci retracement of the
-Dec 3–5 selloff leg (daily closes, CoinGecko):
-
-| Level | Calculation | Price |
-|---|---|---|
-| Leg high (Dec 3) | H | $52,885 |
-| Leg low (Dec 5) | L | $43,042 |
-| Range | H − L | $9,843 |
-| 38.2% retrace | L + 0.382 × R | $46,802 |
-| 61.8% retrace | L + 0.618 × R | $49,125 |
-| **78.6% retrace** | **L + 0.786 × R** | **$50,779** |
-
-Live check at build (CoinGecko, Thu 2026-12-10 ~02:20 UTC): BTC $49,129 —
-$4 above the 61.8% level — on $43B 24h volume, after printing a $50,990
-intraday high. The bounce has already reclaimed the 61.8% level; the 78.6%
-level is the next rung, just under today's high. Re-check at v2 (CoinGecko,
-Thu 2026-12-10 ~02:45 UTC): BTC $48,972, 24h high still $50,990 — price
-testing the 61.8% shelf from just below it.
-
-**Anchor 2 — macro catalyst.** US November CPI prints Thu Dec 10, 8:30 ET.
-Consensus: headline −0.1% m/m (prior +0.4%), core +0.2% m/m (Bloomberg
-median). The Fed hiked 25bp on Wed Dec 9 and signalled more hikes in 2027;
-futures price ~77% for a January hike. A soft print cools that hawkish path
-and the relief flow carries the bounce to the 78.6% retrace by Friday's close.
-
-**Retrace alternative, priced and rejected.** A hot print (core ≥ 0.3%)
-would keep January-hike odds intact, reject the bounce at the 61.8% level
-and send BTC back to the 38.2% retrace, $46,802. It loses: price already
-holds the 61.8% level as support, the bounce already printed $50,990
-intraday (above the target), and the Friday close brackets a full week of
-repair after the Dec 4 −14% crash day rather than a fresh low. A violent
-down day retraces the next day — this call rides the bounce, it does not
-extrapolate the crash into a continued slide.
-
-**Falsifier:** core CPI ≥ 0.3% m/m or headline ≥ +0.2% m/m breaks the
-thesis; the call would then be wrong, not hedged.
+$46,397 + 0.382 × ($51,100 − $46,397) = $48,194 (rounded).
 
 ## Run
 
 ```sh
-python3 main.py
+MAKEFUN_OUTPUT_DIR=./output node main.ts
 ```
 
-Writes the sentence to `/output/entry.txt`
-(or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set). Deterministic, no network,
-no clock, no environment input.
+Writes the sentence to `$MAKEFUN_OUTPUT_DIR/entry.txt`
+(or `/output/entry.txt` when unset). Deterministic, no network,
+no clock, no environment input beyond the output directory.
 
 ## License
 
